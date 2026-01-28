@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>禁煙ウォッチ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 初期画面 -->
+<div id="startScreen" class="screen">
+  <h1 class="title">禁煙活</h1>
+
+  <label class="input-group">
+    1日何本？
+    <input type="number" id="cigsPerDay" value="20">
+  </label>
+
+  <label class="input-group">
+    1箱の値段（円）
+    <input type="number" id="pricePerPack" value="500">
+  </label>
+
+  <button id="startBtn" type="button" class="primary">
+    禁煙スタート
+  </button>
+</div>
+
+<!-- メイン画面 -->
+<div id="mainScreen" class="screen" style="display:none;">
+
+  <button id="darkToggle" class="dark-toggle">
+    🌙 ダークモード
+  </button>
+
+  <div class="cards">
+
+    <div class="card time">
+      <div class="label">禁煙時間</div>
+      <div id="time" class="value">
+        0日 00時間 00分 00秒
+      </div>
+    </div>
+
+    <div class="card money">
+      <div class="label">節約できた金額</div>
+      <div id="money" class="value">¥0</div>
+    </div>
+
+    <div class="card life">
+      <div class="label">伸びた寿命</div>
+      <div id="life" class="value">
+        0日 00時間 00分
+      </div>
+    </div>
+
+    <div class="card cigs">
+      <div class="label">禁煙できた本数</div>
+      <div id="cigs" class="value">0本</div>
+    </div>
+
+  </div>
+
+  <button id="resetBtn" type="button" class="danger">
+    禁煙をやめる
+  </button>
+</div>
+
+<div id="milestone" class="milestone hidden"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

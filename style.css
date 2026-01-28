@@ -1,0 +1,213 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f2f4f7;
+  margin: 0;
+  padding: 0;
+}
+
+#startScreen,
+#mainScreen {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+/* ===== タイトル ===== */
+h1 {
+  font-size: 28px;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+/* ===== 入力エリア ===== */
+label {
+  display: block;
+  margin-bottom: 16px;
+  font-size: 14px;
+  color: #555;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+/* ===== ボタン ===== */
+button {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+#startBtn {
+  background: #4f7cff;
+  color: white;
+  margin-top: 24px;
+}
+
+#startBtn:hover {
+  opacity: 0.9;
+}
+
+#resetBtn {
+  background: #e53935;
+  color: white;
+  margin-top: 32px;
+}
+
+/* ===== メイン表示 ===== */
+#time {
+  font-size: 22px;
+  margin: 24px 0 8px;
+  text-align: center;
+}
+
+#money,
+#life {
+  font-size: 26px;
+  font-weight: bold;
+  text-align: center;
+  margin: 8px 0 24px;
+}
+#cigs {
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.milestone {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #222;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.milestone.show {
+  opacity: 1;
+}
+
+.hidden {
+  display: none;
+}
+
+/* 説明テキスト */
+p {
+  text-align: center;
+  margin: 0;
+  color: #666;
+}
+
+/* ===== ダークモード ===== */
+
+body.dark {
+  background: #111;
+  color: #eee;
+}
+
+body.dark .card,
+body.dark .box {
+  background: #1c1c1c;
+  color: #eee;
+}
+
+body.dark button {
+  background: #333;
+  color: #eee;
+}
+
+.dark-toggle {
+  margin-top: 12px;
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 18px;
+  padding: 18px 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+.label {
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 6px;
+  letter-spacing: 0.05em;
+}
+
+.value {
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.card.money .value {
+  color: #2ecc71; /* 節約＝緑 */
+}
+
+.card.cigs .value {
+  color: #3498db; /* 本数＝青 */
+}
+
+.card.life .value {
+  color: #9b59b6; /* 寿命＝紫 */
+}
+body {
+  padding: 20px;
+}
+
+#mainScreen {
+  max-width: 420px;
+  margin: 0 auto;
+}
+button {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 999px;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  background: #eee;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+button:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+
+/* ===== スマホ向け微調整 ===== */
+@media (max-width: 480px) {
+  #startScreen,
+  #mainScreen {
+    padding: 24px 16px;
+  }
+}
+
